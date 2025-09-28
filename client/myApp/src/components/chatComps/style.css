@@ -1,0 +1,63 @@
+/* ChatlistComp */
+.users-list {
+    flex: 1;
+    margin-top: 26px;
+    border: 2px solid brown;
+    min-width: 20%;
+    display: flex;
+    flex-direction: column;
+    height: 550px;
+    max-height: 550px;
+    overflow-y: scroll;
+    background: linear-gradient(to top, #a1ffce, #faffd1);
+}
+
+.oneUsrOnline {
+    margin: auto;
+    margin-bottom: 20px;
+    padding: 20px;
+    color: blue;
+    border: 2px solid orange;
+    cursor: pointer;
+    background: linear-gradient(to bottom, #c9d6ff, #e2e2e2);
+    font-weight: bold;
+}
+
+
+/* ChatBoxComp */
+.rightSideContainer {
+    flex: 2;
+    margin-top: 26px;
+    display: flex;
+    flex-direction: column; 
+    width: 500px;  
+}
+
+.chatbox-container {
+    background: linear-gradient(to bottom, #00c9ff, #00eeff);
+    border: 2px solid brown;
+    min-width: 50%;
+    padding: 20px;
+    height: 550px;
+    max-height: 550px;
+    overflow-y: scroll;    
+}
+
+.chatbox {
+    display: flex;
+    flex-direction: column;    
+}
+
+.chatbox p {
+    width: fit-content;
+    height: fit-content;
+    padding: 3px;
+    color: #fff;
+}
+
+/* .newMsgBox {
+
+} */
+
+
+
